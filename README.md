@@ -1213,6 +1213,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 
 - [thumbgate](https://clawhub.ai/igorganapolsky/thumbgate) - Blocks known-bad agent tool calls before they run.
 - [clawvet](https://clawhub.ai/MohibShaikh/clawvet) - Offline AST security scanner and install gate for skills.
+- [tandabill-trust-guard](https://github.com/FluxNimbusAi/tanda) - TandaHBS Trust Bureau: 12 zero-key MCP tools, 6-chain 7-asset x402 support. Whitepaper v3.6: 17 theorems, 50 proofs. Cold install: `npm install https://github.com/FluxNimbusAi/tanda/releases/download/trust-guard-v3.6.0/tandabill-trust-guard-3.6.0.tgz && npx trust-guard selftest` (62291 B, SHA-256 afd58cc8984dd40fdf69d487dd40355f97c1abfa0dda18029331e2b8f65668bb). Sources: https://github.com/FluxNimbusAi/tanda, https://fluxnimbusai.com/.well-known/trust-guard-skill.md
 
 > **[View all 56 skills in Security & Passwords →](categories/security-and-passwords.md)**
 </details>
